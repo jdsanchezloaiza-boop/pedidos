@@ -8,17 +8,26 @@ window.CONFIG = {
   moneda: "COP",
   idioma: "es-CO",
 
-  // Cambiar a false cuando los productos y precios sean los reales.
-  preciosDeEjemplo: true,
-
-  // dibujo: camiseta, gorra, mug, pendon, tarjeta o sticker.
-  // minimo: cantidad mínima. paso: de cuánto en cuánto sube la cantidad.
+  // precio: solo el número, sin puntos (por ejemplo 4500). Con null se muestra "Precio por confirmar".
+  // sabores: opcional; el cliente elige uno.
+  // foto: nombre del archivo dentro de la carpeta imagenes.
   productos: [
-    { id: "camiseta", nombre: "Camiseta estampada", detalle: "Algodón, estampado al frente", precio: 32000, minimo: 6, paso: 1, dibujo: "camiseta" },
-    { id: "pendon", nombre: "Pendón", detalle: "Lona de 80 × 200 cm, con base", precio: 95000, minimo: 1, paso: 1, dibujo: "pendon" },
-    { id: "mug", nombre: "Mug", detalle: "Cerámica de 11 onzas", precio: 18000, minimo: 6, paso: 1, dibujo: "mug" },
-    { id: "gorra", nombre: "Gorra bordada", detalle: "Bordado al frente, cierre ajustable", precio: 28000, minimo: 6, paso: 1, dibujo: "gorra" },
-    { id: "tarjeta", nombre: "Tarjetas de presentación", detalle: "9 × 5 cm, impresas a dos caras", precio: 150, minimo: 500, paso: 500, dibujo: "tarjeta" },
-    { id: "sticker", nombre: "Stickers troquelados", detalle: "Vinilo de 6 cm, resistente al agua", precio: 600, minimo: 100, paso: 50, dibujo: "sticker" }
+    { id: "lokino", nombre: "Lokiño", detalle: "Caramelos masticables, 100 unidades", categoria: "Dulces", precio: null, foto: "lokino.webp" },
+    { id: "cheese-tris", nombre: "Cheese Tris", detalle: "Pasabocas de maíz con queso, 150 g", categoria: "Pasabocas", precio: null, foto: "cheese-tris.webp" },
+    { id: "nucita", nombre: "Nucita wafer", detalle: "Wafer con avellana, Colombina", categoria: "Galletas", precio: null, foto: "nucita.webp" },
+    { id: "masmelos", nombre: "Masmelos", detalle: "Bolsa de masmelos de colores", categoria: "Dulces", precio: null, foto: "masmelos.webp" },
+    { id: "flaps", nombre: "Flaps", detalle: "Cereal relleno, 150 g", categoria: "Pasabocas", precio: null, foto: "flaps.webp", sabores: ["Dulce de leche", "Chocolate"] },
+    { id: "muuu", nombre: "Muuu", detalle: "Galletas de leche, 10 paquetes, 216 g", categoria: "Galletas", precio: null, foto: "muuu.webp" },
+    { id: "merengues", nombre: "Merengues", detalle: "Caja de merengues de colores", categoria: "Dulces", precio: null, foto: "merengues.webp" },
+    { id: "pepito", nombre: "Pepito", detalle: "Pasabocas de maíz horneado", categoria: "Pasabocas", precio: null, foto: "pepito.webp" },
+    { id: "galletas-rellenas", nombre: "Galletas rellenas", detalle: "Bolsa de 5 galletas", categoria: "Galletas", precio: null, foto: "galletas-rellenas.webp" },
+    { id: "cafe-gurme", nombre: "Café Gurmé", detalle: "Dulces de café, 50 unidades", categoria: "Dulces", precio: null, foto: "cafe-gurme.webp" },
+    { id: "mega-bit", nombre: "Mega Bit", detalle: "Cereal de cacao relleno de chocolate", categoria: "Pasabocas", precio: null, foto: "mega-bit.webp" },
+    { id: "maria", nombre: "María La Pampa", detalle: "Galletas dulces tipo María", categoria: "Galletas", precio: null, foto: "maria.webp" },
+    { id: "yogurt", nombre: "Happy Iogurte", detalle: "Caramelos masticables Florestal, 250 g", categoria: "Dulces", precio: null, foto: "yogurt.webp" },
+    { id: "kikitos", nombre: "Kikitos", detalle: "Pasabocas horneados de queso", categoria: "Pasabocas", precio: null, foto: "kikitos.webp" },
+    { id: "babo", nombre: "Babo La Pampa", detalle: "Galletas rellenas de chocolate", categoria: "Galletas", precio: null, foto: "babo.webp" },
+    { id: "flopito", nombre: "Flopito Baby", detalle: "Chupetas de fresa Florestal, 200 g", categoria: "Dulces", precio: null, foto: "flopito.webp" },
+    { id: "galletas-caja", nombre: "Galletas en caja", detalle: "Caja de galletas redondas", categoria: "Galletas", precio: null, foto: "galletas-caja.webp" }
   ]
 };

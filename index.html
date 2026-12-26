@@ -3,36 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>vxcontfi: publicidad impresa con tu marca</title>
-<meta name="description" content="Escribe tu marca, mírala en camisetas, pendones, mugs y más, y arma tu pedido.">
+<title>VX Confit: dulces, galletas y pasabocas</title>
+<meta name="description" content="Dulces, galletas y pasabocas. Arma tu pedido en VX Confit.">
+<meta name="theme-color" content="#ff1493">
+<link rel="icon" href="imagenes/logo.webp">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 <header class="barra">
-  <a class="logo" href="#inicio">vxcontfi</a>
+  <a class="logo" href="#inicio">VX <span>Confit</span></a>
   <button class="ver-pedido" id="abrir" type="button">Pedido <span id="contador">0</span></button>
 </header>
 
 <main>
   <section class="portada" id="inicio">
     <div class="portada-texto">
-      <h1>Tu marca, donde todos la vean</h1>
-      <form id="probar">
-        <label for="marca">Escribe tu marca y mírala impresa</label>
-        <input id="marca" type="text" maxlength="18" autocomplete="organization" placeholder="Tu marca">
-        <fieldset>
-          <legend>Color</legend>
-          <div id="colores"></div>
-        </fieldset>
-        <button class="principal" type="submit">Ver los productos</button>
-      </form>
+      <img class="sello" src="imagenes/logo.webp" width="640" height="583" alt="VX Confit">
+      <div>
+        <h1>Antójate de todo</h1>
+        <p>Dulces, galletas y pasabocas para la casa, la fiesta o el negocio.</p>
+        <a class="boton" href="#catalogo">Armar mi pedido</a>
+      </div>
     </div>
-    <div class="valla" id="valla"></div>
+    <div class="mostrador" aria-hidden="true">
+      <img src="imagenes/recorte-flaps.webp" alt="">
+      <img src="imagenes/recorte-pepito.webp" alt="">
+      <img src="imagenes/recorte-nucita.webp" alt="">
+      <img src="imagenes/recorte-lokino.webp" alt="">
+      <img src="imagenes/recorte-muuu.webp" alt="">
+      <img src="imagenes/recorte-cafe-gurme.webp" alt="">
+      <img src="imagenes/recorte-yogurt.webp" alt="">
+    </div>
   </section>
 
-  <section class="catalogo" id="catalogo" tabindex="-1" aria-labelledby="titulo-catalogo">
-    <h2 id="titulo-catalogo">Elige dónde va</h2>
-    <p class="aviso" id="aviso" hidden>Productos y precios de ejemplo.</p>
+  <section class="catalogo" id="catalogo" aria-labelledby="titulo-catalogo">
+    <div class="catalogo-cabeza">
+      <h2 id="titulo-catalogo">¿Qué se te antoja?</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar productos"></div>
+    </div>
     <ul id="productos"></ul>
   </section>
 </main>
@@ -49,9 +57,9 @@
     <form id="enviar">
       <label for="nombre">Tu nombre</label>
       <input id="nombre" type="text" required maxlength="80" autocomplete="name">
-      <label for="notas">Detalles del pedido (opcional)</label>
-      <textarea id="notas" rows="3" maxlength="500" placeholder="Tallas, fecha de entrega, dirección"></textarea>
-      <button class="principal" type="submit" id="boton-enviar"></button>
+      <label for="notas">Detalles de entrega (opcional)</label>
+      <textarea id="notas" rows="3" maxlength="500" placeholder="Dirección, barrio, hora"></textarea>
+      <button class="boton" type="submit" id="boton-enviar"></button>
     </form>
   </div>
   <p id="estado" role="status"></p>

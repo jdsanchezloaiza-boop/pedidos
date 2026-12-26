@@ -1,7 +1,7 @@
-# vxcontfi
+# VX Confit
 
-Página publicitaria con sistema de pedidos. El visitante escribe su marca, la ve
-impresa en los productos y arma un pedido que llega por WhatsApp.
+Página publicitaria con sistema de pedidos para la confitería VX Confit. El cliente
+recorre el catálogo, arma su pedido y lo envía por WhatsApp.
 
 ## Uso
 
@@ -10,8 +10,10 @@ Abre `index.html` en el navegador. No requiere instalación ni servidor.
 ## Configuración
 
 Todo lo propio del negocio está en `config.js`: número de WhatsApp, moneda,
-productos, precios y cantidades mínimas. Cuando los precios sean los reales,
-cambia `preciosDeEjemplo` a `false`.
+productos y precios. Las fotos van en la carpeta `imagenes`.
+
+- Sin número de WhatsApp, el pedido solo se copia como texto.
+- Un producto con `precio: null` aparece como "Precio por confirmar".
 
 ## Límites actuales
 

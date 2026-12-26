@@ -15,10 +15,10 @@ window.CONFIG = {
     { id: "lokino", nombre: "Lokiño", detalle: "Caramelos masticables, 100 unidades", categoria: "Dulces", precio: null, foto: "lokino.webp" },
     { id: "cheese-tris", nombre: "Cheese Tris", detalle: "Pasabocas de maíz con queso, 150 g", categoria: "Pasabocas", precio: null, foto: "cheese-tris.webp" },
     { id: "nucita", nombre: "Nucita wafer", detalle: "Wafer con avellana, Colombina", categoria: "Galletas", precio: null, foto: "nucita.webp" },
-    { id: "masmelos", nombre: "Masmelos", detalle: "Bolsa de masmelos de colores", categoria: "Dulces", precio: null, foto: "masmelos.webp" },
-    { id: "flaps", nombre: "Flaps", detalle: "Cereal relleno, 150 g", categoria: "Pasabocas", precio: null, foto: "flaps.webp", sabores: ["Dulce de leche", "Chocolate"] },
+    { id: "masmelos", nombre: "Huevos de gato", detalle: "Bolsa de masmelos de colores", categoria: "Dulces", precio: null, foto: "masmelos.webp" },
+    { id: "flaps", nombre: "Flip", detalle: "Cereal relleno, 150 g", categoria: "Pasabocas", precio: null, foto: "flaps.webp", sabores: ["Dulce de leche", "Chocolate"] },
     { id: "muuu", nombre: "Muuu", detalle: "Galletas de leche, 10 paquetes, 216 g", categoria: "Galletas", precio: null, foto: "muuu.webp" },
-    { id: "merengues", nombre: "Merengues", detalle: "Caja de merengues de colores", categoria: "Dulces", precio: null, foto: "merengues.webp" },
+    { id: "merengues", nombre: "Suspiros", detalle: "Caja de suspiros de colores", categoria: "Dulces", precio: null, foto: "merengues.webp" },
     { id: "pepito", nombre: "Pepito", detalle: "Pasabocas de maíz horneado", categoria: "Pasabocas", precio: null, foto: "pepito.webp" },
     { id: "galletas-rellenas", nombre: "Galletas rellenas", detalle: "Bolsa de 5 galletas", categoria: "Galletas", precio: null, foto: "galletas-rellenas.webp" },
     { id: "cafe-gurme", nombre: "Café Gurmé", detalle: "Dulces de café, 50 unidades", categoria: "Dulces", precio: null, foto: "cafe-gurme.webp" },
@@ -28,6 +28,6 @@ window.CONFIG = {
     { id: "kikitos", nombre: "Kikitos", detalle: "Pasabocas horneados de queso", categoria: "Pasabocas", precio: null, foto: "kikitos.webp" },
     { id: "babo", nombre: "Babo La Pampa", detalle: "Galletas rellenas de chocolate", categoria: "Galletas", precio: null, foto: "babo.webp" },
     { id: "flopito", nombre: "Flopito Baby", detalle: "Chupetas de fresa Florestal, 200 g", categoria: "Dulces", precio: null, foto: "flopito.webp" },
-    { id: "galletas-caja", nombre: "Galletas en caja", detalle: "Caja de galletas redondas", categoria: "Galletas", precio: null, foto: "galletas-caja.webp" }
+    { id: "galletas-caja", nombre: "Polvorosas", detalle: "Caja de galletas polvorosas", categoria: "Galletas", precio: null, foto: "galletas-caja.webp" }
   ]
 };

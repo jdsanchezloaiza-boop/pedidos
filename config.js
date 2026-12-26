@@ -1,15 +1,11 @@
 // Aquí se cambia todo lo propio del negocio. No hace falta tocar los demás archivos.
 window.CONFIG = {
-  // Número de WhatsApp que recibe los pedidos: indicativo del país + número, solo dígitos.
-  // Mientras esté vacío, el pedido se copia como texto en lugar de enviarse.
-  whatsapp: "",
-
   // Moneda y formato de los precios.
   moneda: "COP",
   idioma: "es-CO",
 
-  // precio: solo el número, sin puntos (por ejemplo 4500). Con null se muestra "Precio por confirmar".
-  // sabores: opcional; el cliente elige uno.
+  // precio: solo el número, sin puntos (por ejemplo 4500). Con null no se muestra precio.
+  // sabores: opcional; se muestran debajo del producto.
   // foto: nombre del archivo dentro de la carpeta imagenes.
   productos: [
     { id: "lokino", nombre: "Lokiño", detalle: "Caramelos masticables, 100 unidades", categoria: "Dulces", precio: null, foto: "lokino.webp" },

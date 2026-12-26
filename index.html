@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VX Confit: dulces, galletas y pasabocas</title>
-<meta name="description" content="Dulces, galletas y pasabocas. Arma tu pedido en VX Confit.">
+<meta name="description" content="Conoce los dulces, galletas y pasabocas de VX Confit.">
 <meta name="theme-color" content="#ff1493">
 <link rel="icon" href="imagenes/logo.webp">
 <link rel="stylesheet" href="estilos.css">
@@ -12,7 +12,6 @@
 <body>
 <header class="barra">
   <a class="logo" href="#inicio">VX <span>Confit</span></a>
-  <button class="ver-pedido" id="abrir" type="button">Pedido <span id="contador">0</span></button>
 </header>
 
 <main>
@@ -22,7 +21,7 @@
       <div>
         <h1>Antójate de todo</h1>
         <p>Dulces, galletas y pasabocas para la casa, la fiesta o el negocio.</p>
-        <a class="boton" href="#catalogo">Armar mi pedido</a>
+        <a class="boton" href="#catalogo">Ver los productos</a>
       </div>
     </div>
     <div class="mostrador" aria-hidden="true">
@@ -45,27 +44,6 @@
   </section>
 </main>
 
-<dialog id="pedido" aria-labelledby="titulo-pedido">
-  <div class="pedido-cabeza">
-    <h2 id="titulo-pedido">Tu pedido</h2>
-    <button type="button" id="cerrar">Cerrar</button>
-  </div>
-  <p id="vacio">Aún no has agregado productos.</p>
-  <div id="lleno">
-    <ul id="lineas"></ul>
-    <p class="total"><span>Total</span> <strong id="total"></strong></p>
-    <form id="enviar">
-      <label for="nombre">Tu nombre</label>
-      <input id="nombre" type="text" required maxlength="80" autocomplete="name">
-      <label for="notas">Detalles de entrega (opcional)</label>
-      <textarea id="notas" rows="3" maxlength="500" placeholder="Dirección, barrio, hora"></textarea>
-      <button class="boton" type="submit" id="boton-enviar"></button>
-    </form>
-  </div>
-  <p id="estado" role="status"></p>
-  <textarea id="copia" rows="8" readonly hidden aria-label="Texto del pedido"></textarea>
-</dialog>
-<p class="solo-lector" id="anuncio" role="status"></p>
 
 <script src="config.js"></script>
 <script src="app.js"></script>

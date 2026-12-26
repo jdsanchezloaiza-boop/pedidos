@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vxcontfi: publicidad impresa con tu marca</title>
+<meta name="description" content="Escribe tu marca, mírala en camisetas, pendones, mugs y más, y arma tu pedido.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra">
+  <a class="logo" href="#inicio">vxcontfi</a>
+  <button class="ver-pedido" id="abrir" type="button">Pedido <span id="contador">0</span></button>
+</header>
+
+<main>
+  <section class="portada" id="inicio">
+    <div class="portada-texto">
+      <h1>Tu marca, donde todos la vean</h1>
+      <form id="probar">
+        <label for="marca">Escribe tu marca y mírala impresa</label>
+        <input id="marca" type="text" maxlength="18" autocomplete="organization" placeholder="Tu marca">
+        <fieldset>
+          <legend>Color</legend>
+          <div id="colores"></div>
+        </fieldset>
+        <button class="principal" type="submit">Ver los productos</button>
+      </form>
+    </div>
+    <div class="valla" id="valla"></div>
+  </section>
+
+  <section class="catalogo" id="catalogo" tabindex="-1" aria-labelledby="titulo-catalogo">
+    <h2 id="titulo-catalogo">Elige dónde va</h2>
+    <p class="aviso" id="aviso" hidden>Productos y precios de ejemplo.</p>
+    <ul id="productos"></ul>
+  </section>
+</main>
+
+<dialog id="pedido" aria-labelledby="titulo-pedido">
+  <div class="pedido-cabeza">
+    <h2 id="titulo-pedido">Tu pedido</h2>
+    <button type="button" id="cerrar">Cerrar</button>
+  </div>
+  <p id="vacio">Aún no has agregado productos.</p>
+  <div id="lleno">
+    <ul id="lineas"></ul>
+    <p class="total"><span>Total</span> <strong id="total"></strong></p>
+    <form id="enviar">
+      <label for="nombre">Tu nombre</label>
+      <input id="nombre" type="text" required maxlength="80" autocomplete="name">
+      <label for="notas">Detalles del pedido (opcional)</label>
+      <textarea id="notas" rows="3" maxlength="500" placeholder="Tallas, fecha de entrega, dirección"></textarea>
+      <button class="principal" type="submit" id="boton-enviar"></button>
+    </form>
+  </div>
+  <p id="estado" role="status"></p>
+  <textarea id="copia" rows="8" readonly hidden aria-label="Texto del pedido"></textarea>
+</dialog>
+<p class="solo-lector" id="anuncio" role="status"></p>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

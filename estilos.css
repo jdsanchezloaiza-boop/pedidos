@@ -47,7 +47,11 @@ h3{font-size:1.45rem}
 .detalle{margin-top:.25rem;color:var(--gris)}
 .precio{margin-top:.5rem;font-weight:700;font-variant-numeric:tabular-nums}
 
+.whatsapp{position:fixed;z-index:3;right:clamp(1rem,3vw,2rem);bottom:calc(1rem + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.5rem;padding:0 1.5rem;border-radius:999px;background:#25d366;color:var(--negro);font-weight:700;font-size:1.05rem;text-decoration:none;box-shadow:0 4px 14px rgb(20 10 28/.3)}
+.whatsapp:hover{background:#4be083}
+
 @media(max-width:640px){
+  .whatsapp{left:1rem;right:1rem}
   .portada-texto{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:1rem}
   .sello{width:10.5rem}
   .portada p{margin-inline:auto}

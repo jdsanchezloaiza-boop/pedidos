@@ -31,4 +31,10 @@
     return b;
   });
   $("filtros").append(...filtros);
+
+  const telefono = String(C.whatsapp).replace(/\D/g, "");
+  if (telefono) {
+    $("whatsapp").href = `https://wa.me/${telefono}?text=${encodeURIComponent(C.mensajeWhatsapp)}`;
+    $("whatsapp").hidden = false;
+  }
 })();

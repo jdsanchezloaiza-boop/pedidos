@@ -33,7 +33,7 @@ h1{font-size:clamp(2.9rem,7.6vw,6.25rem);color:#fff;text-wrap:balance}
 .mostrador img:nth-child(odd){z-index:1;top:1rem}
 .mostrador img:nth-child(1){width:clamp(10rem,17.5vw,20rem)}
 
-.catalogo{padding:clamp(3rem,6vw,5rem) var(--margen) 6rem}
+.catalogo{padding:clamp(3rem,6vw,5rem) var(--margen)}
 .catalogo-cabeza{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem 2rem;margin-bottom:2rem}
 h2{font-size:clamp(2rem,4vw,3.25rem)}
 .filtros{display:flex;flex-wrap:wrap;gap:.5rem}
@@ -46,6 +46,10 @@ h2{font-size:clamp(2rem,4vw,3.25rem)}
 h3{font-size:1.45rem}
 .detalle{margin-top:.25rem;color:var(--gris)}
 .precio{margin-top:.5rem;font-weight:700;font-variant-numeric:tabular-nums}
+
+.pie{padding:clamp(2.5rem,5vw,4rem) var(--margen) 7.5rem;background:var(--negro);color:#fff}
+.pie h2{color:var(--amarillo)}
+.pie address{margin-top:.6rem;font-style:normal;font-size:1.25rem;font-weight:600;text-wrap:balance}
 
 .whatsapp{position:fixed;z-index:3;right:clamp(1rem,3vw,2rem);bottom:calc(1rem + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.5rem;padding:0 1.5rem;border-radius:999px;background:#25d366;color:var(--negro);font-weight:700;font-size:1.05rem;text-decoration:none;box-shadow:0 4px 14px rgb(20 10 28/.3)}
 .whatsapp:hover{background:#4be083}

@@ -1,10 +1,5 @@
 // Aquí se cambia todo lo propio del negocio. No hace falta tocar los demás archivos.
 window.CONFIG = {
-  // WhatsApp del vendedor: indicativo del país + número, solo dígitos, sin el 0 inicial.
-  // Mientras esté vacío, el botón de WhatsApp no aparece.
-  whatsapp: "584125143339",
-  mensajeWhatsapp: "Hola VX Confit, vi su catálogo y quiero más información.",
-
   // Moneda y formato de los precios.
   moneda: "COP",
   idioma: "es-CO",
